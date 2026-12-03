@@ -2,7 +2,7 @@
   "schema": "reservoir/index/v1",
   "repository": "https://github.com/yifeng-shen/reservoir",
   "branch": "main",
-  "generated_at": "2026-11-10T01:00:19Z",
+  "generated_at": "2026-12-03T03:48:56Z",
   "counts": {
     "files": 34,
     "placeholders": 471
@@ -343,8 +343,8 @@
       "summary": "AI 写入缓冲区：原始观察、建议与待确认偏好",
       "updated": "2026-10-31",
       "tags": [],
-      "bytes": 3669,
-      "sha256": "14da0d94e4084450",
+      "bytes": 6036,
+      "sha256": "0a20b18ced2ba75a",
       "placeholders": 2,
       "raw_url": "https://raw.githubusercontent.com/yifeng-shen/reservoir/main/memory/inbox.md",
       "html_url": "https://github.com/yifeng-shen/reservoir/blob/main/memory/inbox.md"
